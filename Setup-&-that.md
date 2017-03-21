@@ -5,7 +5,7 @@ After this has been done, type in the following code:
 ```
 {
   "prefix" : "<your desired prefix>",
-  "token" : "<your token here>
+  "token" : "<your token here>"
 }
 ```
 You can find your personal token by following these steps:
